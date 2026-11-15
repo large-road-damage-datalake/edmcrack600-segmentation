@@ -24,7 +24,7 @@
     "task_subtype": "semantic_segmentation"
   },
   "imaging_setup": {
-    "camera": "Vehicle-mounted roadway imaging cameras",
+    "camera": "Vehicle-mounted action camera (GoPro Hero 7 Black)",
     "camera_viewpoint": [
       "wide-view"
     ],
@@ -120,9 +120,11 @@
         "annotation_coverage": 1.0,
         "dataset_size": "1.91 GB",
         "dataset_size_bytes": 2055102604,
-        "dataset_file_count": 1200
+        "dataset_file_count": 1200,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 600
   },
   "geographic_coverage": {
     "countries": [
@@ -133,22 +135,27 @@
         "annotation_coverage": 1.0
       }
     ],
-    "temporal_scope": "Published 2020"
+    "temporal_scope": "Captured on roads in Edmonton, Alberta, Canada; published 2020"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level crack masks released by source authors",
+    "annotation_quality": "Pixel-level binary crack masks released by the source authors (600 image-mask pairs at 1920x1080)",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset and supporting papers"
   },
   "authors": [
     {
       "name": "Qipei Mei",
-      "affiliation": "University of Alberta",
+      "affiliation": "Department of Civil and Environmental Engineering, University of Alberta, Edmonton, Alberta, Canada",
       "role": "Dataset Creator"
     },
     {
-      "name": "Mohammad G\u00fcl",
-      "affiliation": "University of Alberta",
+      "name": "Mustafa G\u00fcl",
+      "affiliation": "Department of Civil and Environmental Engineering, University of Alberta, Edmonton, Alberta, Canada",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Md Riasat Azim",
+      "affiliation": "Department of Civil and Environmental Engineering, University of Alberta, Edmonton, Alberta, Canada",
       "role": "Dataset Creator"
     }
   ],
@@ -156,11 +163,11 @@
   "links": {
     "github": "https://github.com/large-road-damage-datalake/edmcrack600-segmentation",
     "download": "https://github.com/mqp2259/EdmCrack600",
-    "paper": "https://www.sciencedirect.com/science/article/abs/pii/S0950061820314021?via%3Dihub",
+    "paper": "https://doi.org/10.1016/j.conbuildmat.2020.119397",
     "homepage": "https://github.com/mqp2259/EdmCrack600"
   },
   "citation": {
-    "bibtex": "@article{mei2020costeffective,\n  title = {A cost effective solution for pavement crack inspection using cameras and deep neural networks},\n  author = {Mei, Qipei and Gul, Mohammad},\n  journal = {Construction and Building Materials},\n  volume = {256},\n  pages = {119397},\n  year = {2020},\n  doi = {10.1016/j.conbuildmat.2020.119397}\n}"
+    "bibtex": "@article{mei2020costeffective,\n  title = {A cost effective solution for pavement crack inspection using cameras and deep neural networks},\n  author = {Mei, Qipei and G{\\\"u}l, Mustafa},\n  journal = {Construction and Building Materials},\n  volume = {256},\n  pages = {119397},\n  year = {2020},\n  doi = {10.1016/j.conbuildmat.2020.119397}\n}\n\n@article{mei2020densely,\n  title = {Densely connected deep neural network considering connectivity of pixels for automatic crack detection},\n  author = {Mei, Qipei and G{\\\"u}l, Mustafa and Azim, Md Riasat},\n  journal = {Automation in Construction},\n  volume = {110},\n  pages = {103018},\n  year = {2020},\n  doi = {10.1016/j.autcon.2019.103018}\n}"
   },
   "tags": [
     "segmentation",
