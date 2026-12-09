@@ -4,7 +4,7 @@
     "id": "edmcrack600-segmentation",
     "name": "EdmCrack600",
     "short_name": "edmcrack600-seg",
-    "description": "Segmentation packaging of EdmCrack600, a pixel-level annotated pavement crack dataset collected from roads in Edmonton, Canada.",
+    "description": "EdmCrack600 is a pixel-level annotated pavement crack dataset collected from roads in Edmonton, Canada.",
     "year": 2020
   },
   "project_context": {
